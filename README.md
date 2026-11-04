@@ -49,10 +49,6 @@ npm run dev
 
 The server needs an OpenAI API key and a MongoDB connection string in a `.env` file. <!-- TODO: list the exact variable names your code reads, and fix the commands above if your scripts differ -->
 
-## Screenshots
-
-<!-- TODO: add screenshots: uploading the answer scheme, grading in progress, marks with confidence colours, re-evaluation, PDF export -->
-
 ## Author
 
 **Nandhagopu A** · [LinkedIn](https://www.linkedin.com/in/nandhagopu/) · [GitHub](https://github.com/Nandhu2575)
