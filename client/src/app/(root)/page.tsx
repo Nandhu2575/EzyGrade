@@ -6,7 +6,7 @@ export default function Home() {
   const router = useRouter();
 
   return (
-    <main className="flex items-center justify-center w-screen h-screen overflow-hidden bg-white">
+    <main className="flex items-center justify-center min-h-screen bg-white">
       <div className="container mx-auto px-4 py-12 max-w-6xl">
         {/* Hero Section */}
         <div className="flex flex-col items-center text-center mb-16">
@@ -43,25 +43,25 @@ export default function Home() {
                 <svg className="h-5 w-5 text-blue-500 mr-2 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                 </svg>
-                Create exam valuators by uploading question papers and criteria
+                Create an exam by uploading the question paper and answer key (images or PDF)
               </li>
               <li className="flex items-start">
                 <svg className="h-5 w-5 text-blue-500 mr-2 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                 </svg>
-                Bulk upload answer sheets and let AI value them
+                Upload a batch of handwritten answer sheets and let the AI grade them
               </li>
               <li className="flex items-start">
                 <svg className="h-5 w-5 text-blue-500 mr-2 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                 </svg>
-                Save time on answer paper valuation
+                Every answer gets marks, a remark and a confidence level
               </li>
               <li className="flex items-start">
                 <svg className="h-5 w-5 text-blue-500 mr-2 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                 </svg>
-                Review marks assigned by AI
+                Review and adjust any mark, or re-evaluate with your own instructions
               </li>
             </ul>
           </div>
@@ -83,25 +83,25 @@ export default function Home() {
                 <svg className="h-5 w-5 text-blue-500 mr-2 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                 </svg>
-                Generate marklists for each exam
+                Generate a marklist for each exam, ranked by marks
               </li>
               <li className="flex items-start">
                 <svg className="h-5 w-5 text-blue-500 mr-2 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                 </svg>
-                Export marklists as CSV files
+                Download marklists as PDF or CSV
               </li>
               <li className="flex items-start">
                 <svg className="h-5 w-5 text-blue-500 mr-2 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                 </svg>
-                View overall statistics for each exam
+                See the class average and highest and lowest marks
               </li>
               <li className="flex items-start">
                 <svg className="h-5 w-5 text-blue-500 mr-2 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
                 </svg>
-                Track student performance over time
+                Your exams and results stay private to your account
               </li>
             </ul>
           </div>

@@ -1,23 +1,26 @@
 {
-  "name": "server",
+  "name": "ezygrade-server",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "start": "nodemon server.js"
-  },
+  "description": "EzyGrade REST API: AI grading of handwritten answer sheets",
   "type": "module",
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --env-file=.env --watch server.js",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "cors": "^2.8.5",
-    "dotenv": "^16.3.1",
     "express": "^4.21.2",
-    "joi": "^17.11.0",
-    "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.0.0",
-    "nodemon": "^3.0.1",
-    "openai": "^4.17.4"
+    "jose": "^5.9.6",
+    "mongoose": "^8.9.0",
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0",
+    "vitest": "^3.0.0"
   }
 }

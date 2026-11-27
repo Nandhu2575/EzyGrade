@@ -1,26 +1,22 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "../globals.css";
 import "react-toastify/dist/ReactToastify.css";
-import { ClerkProvider } from "@clerk/nextjs";
-
-const inter = Inter({ subsets: ["latin"] });
+import { AuthProvider } from "@/components/AuthProvider";
+import Toasts from "@/components/Toasts";
 
 export const metadata: Metadata = {
 	title: "EzyGrade",
-	description: "Exam Answer Paper Valuation and Marksheet Generation using AI",
+	description: "Exam answer paper valuation and marksheet generation using AI",
+	icons: { icon: "/icon.svg" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
 	return (
-		<ClerkProvider>
-			<html lang="en">
-				<head>
-					<title>EzyGrade</title>
-					<link rel="icon" href="/valuate.png" type="image/png" sizes="any" />
-				</head>
-				<body className={inter.className}>{children}</body>
-			</html>
-		</ClerkProvider>
+		<html lang="en" data-theme="light">
+			<body>
+				<AuthProvider>{children}</AuthProvider>
+				<Toasts />
+			</body>
+		</html>
 	);
 }
