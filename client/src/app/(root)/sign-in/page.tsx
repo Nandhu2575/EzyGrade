@@ -13,11 +13,18 @@ import { getFirebaseAuth, googleProvider, firebaseConfigured } from "@/lib/fireb
 import { useAuth } from "@/components/AuthProvider";
 
 const friendly = (code = "") => {
-	if (/invalid-credential|wrong-password|user-not-found/.test(code)) return "Email or password is incorrect.";
-	if (code.includes("email-already-in-use")) return "An account with this email already exists. Sign in instead.";
-	if (code.includes("weak-password")) return "Use a password with at least 6 characters.";
-	if (code.includes("popup-closed")) return "The Google window was closed before signing in.";
-	return "Sign-in failed. Please try again.";
+  if (code.includes('invalid-credential') || code.includes('wrong-password') || code.includes('user-not-found'))
+    return 'Email or password is incorrect.';
+  if (code.includes('email-already-in-use')) return 'An account with this email already exists. Sign in instead.';
+  if (code.includes('weak-password')) return 'Use a password with at least 6 characters.';
+  if (code.includes('popup-closed') || code.includes('cancelled-popup')) return 'The Google window was closed before signing in.';
+  if (code.includes('popup-blocked')) return 'Your browser blocked the Google pop-up. Allow pop-ups for this site and try again.';
+  if (code.includes('unauthorized-domain'))
+    return `This site's domain (${window.location.hostname}) is not authorized in Firebase. Add it under Authentication > Settings > Authorized domains.`;
+  if (code.includes('operation-not-allowed')) return 'This sign-in method is turned off in Firebase. Enable it under Authentication > Sign-in method.';
+  if (code.includes('api-key') || code.includes('invalid-api-key')) return 'The Firebase API key is wrong. Check the NEXT_PUBLIC_FIREBASE_* values in Vercel.';
+  if (code.includes('configuration-not-found')) return 'Firebase Authentication is not set up for this project. Open Authentication in the Firebase console and click Get started.';
+  return `Sign-in failed (${code || 'unknown error'}). Please try again.`;
 };
 
 function SignInForm() {
